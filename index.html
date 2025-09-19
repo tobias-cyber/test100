@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>NeuroQuiz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('background.png');
+            background-size: cover;
+            background-position: center;
+            color: #333;
+            padding: 20px;
+        }
+        .quiz-container {
+            background-color: rgba(255,255,255,0.9);
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 800px;
+            margin: auto;
+        }
+        .question {
+            font-weight: bold;
+        }
+        .answers label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        .feedback {
+            margin-top: 10px;
+            font-style: italic;
+        }
+        .buttons {
+            margin-top: 20px;
+        }
+        .buttons button {
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>Välkommen till NeuroQuiz!</h1>
+        <p>Klicka på "Starta quiz" för att börja. Du får feedback efter varje fråga och belöningar 🍬🍭🍫 vid rätt svar!</p>
+        <div id="quiz"></div>
+        <div class="buttons">
+            <button onclick="startQuiz()">Starta quiz</button>
+            <button onclick="nextQuestion()">Nästa fråga</button>
+            <button onclick="endQuiz()">Avsluta quiz</button>
+        </div>
+        <div id="result"></div>
+    </div>
+
+    <script>
+        let questions = [];
+        let currentQuestion = 0;
+        let score = 0;
+        let incorrectSources = [];
+
+        async function loadQuestions() {
+            const response = await fetch('questions.json');
+            questions = await response.json();
+        }
+
+        function startQuiz() {
+            currentQuestion = 0;
+            score = 0;
+            incorrectSources = [];
+            showQuestion();
+        }
+
+        function showQuestion() {
+            if (currentQuestion >= questions.length) {
+                endQuiz();
+                return;
+            }
+            const q = questions[currentQuestion];
+            let html = `<div class="question">${q.question}</div><div class="answers">`;
+            q.options.forEach((opt, i) => {
+                html += `<label><input type="checkbox" name="answer" value="${i}"> ${opt}</label>`;
+            });
+            html += `</div><button onclick="submitAnswer()">Svara</button><div class="feedback" id="feedback"></div>`;
+            document.getElementById('quiz').innerHTML = html;
+        }
+
+        function submitAnswer() {
+            const selected = Array.from(document.querySelectorAll('input[name="answer"]:checked')).map(el => parseInt(el.value));
+            const correct = questions[currentQuestion].correct_answers;
+            const feedbackEl = document.getElementById('feedback');
+            const isCorrect = selected.length === correct.length && selected.every(val => correct.includes(val));
+            if (isCorrect) {
+                score++;
+                feedbackEl.innerHTML = "Rätt! 🎉🍬🍭🍫<br><br><strong>Textstycke:</strong><br>" + questions[currentQuestion].source_text;
+            } else {
+                incorrectSources.push({
+                    source: questions[currentQuestion].source,
+                    page: questions[currentQuestion].page
+                });
+                feedbackEl.innerHTML = "Fel. 😢<br><br><strong>Textstycke:</strong><br>" + questions[currentQuestion].source_text;
+            }
+        }
+
+        function nextQuestion() {
+            currentQuestion++;
+            showQuestion();
+        }
+
+        function endQuiz() {
+            let result = `<h2>Quiz avslutat!</h2><p>Du fick ${score} av ${questions.length} rätt.</p>`;
+            if (score === questions.length) {
+                result += "<p>⭐ Du klarade allt! Här får du en stjärna och godis! 🍬🍭🍫</p>";
+            } else {
+                result += "<p>📚 Läs mer i följande källor:</p><ul>";
+                incorrectSources.forEach(src => {
+                    result += `<li>${src.source}, sida ${src.page}</li>`;
+                });
+                result += "</ul>";
+            }
+            document.getElementById('result').innerHTML = result;
+        }
+
+        loadQuestions();
+    </script>
+</body>
+</html>

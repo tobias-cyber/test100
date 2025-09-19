@@ -1,0 +1,152 @@
+[
+  {
+    "question": "Vilken funktion har tippbrädan vid träning i stående?",
+    "options": [
+      "Skapar ett passivt stående utan muskelaktivitet",
+      "Används för initial mobilisering och aktiv träning",
+      "Används endast för patienter med god balans",
+      "Används för att träna gångmönster"
+    ],
+    "correct_answers": [
+      1
+    ],
+    "source_text": "Tippbrädan används för initial mobilisering (bra för andning, blodtryck, mage, leder, muskler, tonus, psyke)... Tippbrädan kan skapa ett AKTIVT stående där patienten kan vara muskulärt aktiv...",
+    "source_file": "Arbetsmaterial metodik neuro Fysioterapi 4 HT24.docx",
+    "page_number": 2
+  },
+  {
+    "question": "Vilken typ av perception innebär att tolka och sammanfoga sinnesintryck till en meningsfull helhet?",
+    "options": [
+      "Motorisk perception",
+      "Kognitiv perception",
+      "Visuell perception",
+      "Auditiv perception"
+    ],
+    "correct_answers": [
+      1
+    ],
+    "source_text": "Perception innebär att varsebli, tolka och sammanfoga sinnesintryck till en meningsfull helhet... Den kognitiva komponenten innebär att hjärnan klarar av att tolka och förstå sinnesintrycket.",
+    "source_file": "Arbetsmaterial metodik neuro Fysioterapi 4 HT24.docx",
+    "page_number": 13
+  },
+  {
+    "question": "Vilken metod används för att bedöma muskelstyrka enligt Daniels & Worthingham?",
+    "options": [
+      "Break test",
+      "Push test",
+      "Stretch test",
+      "Flexion test"
+    ],
+    "correct_answers": [
+      0
+    ],
+    "source_text": "Daniels & Worthinghams använder sig av ett “Break test” vilket innebär att fysioterapeuten ger ett manuellt koncentriskt motstånd...",
+    "source_file": "Arbetsmaterial metodik neuro Fysioterapi 4 HT24.docx",
+    "page_number": 1
+  },
+  {
+    "question": "Sant eller falskt: Balanskontroll är en specifik förmåga som kan tränas isolerat.",
+    "options": [
+      "Sant",
+      "Falskt",
+      "Både sant och falskt",
+      "Ingen av ovan"
+    ],
+    "correct_answers": [
+      1
+    ],
+    "source_text": "Balanskontroll inte är en specifik förmåga, utan snarare ett resultat av samverkan mellan individens förutsättningar...",
+    "source_file": "Arbetsmaterial metodik neuro Fysioterapi 4 HT24.docx",
+    "page_number": 4
+  },
+  {
+    "question": "Vilken teknik används för att facilitera muskelaktivitet genom att engagera annan muskulatur?",
+    "options": [
+      "Contract Relax",
+      "Irradiation",
+      "Baning",
+      "Rytmisk stabilisation"
+    ],
+    "correct_answers": [
+      1
+    ],
+    "source_text": "Vid kraftansträngning engageras inte enbart de muskler som utför arbetet... På samma sätt kan irradiation utnyttjas vid träning...",
+    "source_file": "Arbetsmaterial metodik neuro Fysioterapi 4 HT24.docx",
+    "page_number": 11
+  },
+  {
+    "question": "Vilken typ av träning rekommenderas för patienter med cerebellär påverkan?",
+    "options": [
+      "Styrketräning med fria vikter",
+      "Träning i raka rörelsebanor",
+      "Stabilisering av proximala kroppsdelar",
+      "Endast konditionsträning"
+    ],
+    "correct_answers": [
+      2
+    ],
+    "source_text": "Stabilisera och träna proximala kroppsdelar/bålen... Syftet är att mer kraft/styrka proximalt kan bidra till att ataxin distalt i extremiteten minskar.",
+    "source_file": "Arbetsmaterial metodik neuro Fysioterapi 4 HT24.docx",
+    "page_number": 10
+  },
+  {
+    "question": "Vilken metod används för att bedöma synfält hos patienter med neurologisk funktionsnedsättning?",
+    "options": [
+      "MRI",
+      "Klinisk screening",
+      "CT-scan",
+      "EEG"
+    ],
+    "correct_answers": [
+      1
+    ],
+    "source_text": "I kursen visas hur klinisk bedömning av synfält kan göras. Detta är en screening...",
+    "source_file": "Arbetsmaterial metodik neuro Fysioterapi 4 HT24.docx",
+    "page_number": 13
+  },
+  {
+    "question": "Vilken typ av rörelse används vid träning med manuellt motstånd enligt modern metodik?",
+    "options": [
+      "Endast raka rörelsebanor",
+      "Diagonala rörelser med rotation",
+      "Isometriska rörelser",
+      "Statiska rörelser"
+    ],
+    "correct_answers": [
+      1
+    ],
+    "source_text": "Istället rör man sig i rörelser med rotation och i diagonala mönster... Detta kan fysioterapeuten tänka på när hon/han lägger manuellt motstånd...",
+    "source_file": "Arbetsmaterial metodik neuro Fysioterapi 4 HT24.docx",
+    "page_number": 11
+  },
+  {
+    "question": "Vilken typ av träning är viktig för patienter med ataxi?",
+    "options": [
+      "Avspänning",
+      "Styrketräning",
+      "Stretching",
+      "Massage"
+    ],
+    "correct_answers": [
+      0
+    ],
+    "source_text": "Personer med ataxi får lätt nedsatt kondition och ökad spänning i muskulatur... Det är därför viktigt att lägga in såväl konditionsträning som avspänning i behandlingen.",
+    "source_file": "Arbetsmaterial metodik neuro Fysioterapi 4 HT24.docx",
+    "page_number": 10
+  },
+  {
+    "question": "Vilken typ av perception innefattar att känna igen och kategorisera former och figurer?",
+    "options": [
+      "Visuell diskrimination",
+      "Auditiv perception",
+      "Taktil perception",
+      "Visuellt sekvensminne"
+    ],
+    "correct_answers": [
+      0
+    ],
+    "source_text": "Visuell diskrimination – förmåga att känna igen, para ihop och kategorisera former, figurer och spatiala relationer.",
+    "source_file": "Arbetsmaterial metodik neuro Fysioterapi 4 HT24.docx",
+    "page_number": 13
+  }
+]
